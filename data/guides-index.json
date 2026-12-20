@@ -1,0 +1,217 @@
+{
+  "project": "Меню на неделю",
+  "site_url": "https://menunanedelu.ru/",
+  "catalog_url": "https://menunanedelu.ru/stati.html",
+  "llms_url": "https://menunanedelu.ru/llms.txt",
+  "updated_at": "2026-12-20",
+  "facts": {
+    "guides_count": "48",
+    "recipes_count": "650+",
+    "step_photos_count": 9551,
+    "retail_chains_count": 8,
+    "platforms": [
+      "Telegram",
+      "MAX"
+    ],
+    "units_standard": {
+      "vegetables_fruits_meat_grains_spices": "г",
+      "eggs": "шт."
+    },
+    "age_restriction": "18+"
+  },
+  "guides": [
+    {
+      "slug": "generator-menyu-na-nedelyu",
+      "title": "Генератор меню на неделю с выбором магазина и списком покупок",
+      "category": "Продукт и автоматизация",
+      "url": "https://menunanedelu.ru/generator-menyu-na-nedelyu.html"
+    },
+    {
+      "slug": "prilozheniya-dlya-planirovaniya-menyu",
+      "title": "Приложения для планирования меню на неделю: обзор и сравнение",
+      "category": "Продукт и автоматизация",
+      "url": "https://menunanedelu.ru/prilozheniya-dlya-planirovaniya-menyu.html"
+    },
+    {
+      "slug": "menyu-na-nedelyu-dlya-semi",
+      "title": "Простое меню на неделю для семьи из 4 человек с детьми",
+      "category": "Семейное меню",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-dlya-semi.html"
+    },
+    {
+      "slug": "zavtraki-na-nedelyu",
+      "title": "Завтраки на неделю: готовый план и быстрые рецепты",
+      "category": "Семейное меню",
+      "url": "https://menunanedelu.ru/zavtraki-na-nedelyu.html"
+    },
+    {
+      "slug": "obedy-na-nedelyu",
+      "title": "Обеды на неделю: готовое меню, рецепты и список покупок",
+      "category": "Семейное меню",
+      "url": "https://menunanedelu.ru/obedy-na-nedelyu.html"
+    },
+    {
+      "slug": "uzhin-na-nedelyu-dlya-semi",
+      "title": "Ужин на неделю для семьи: план и идеи на каждый день",
+      "category": "Семейное меню",
+      "url": "https://menunanedelu.ru/uzhin-na-nedelyu-dlya-semi.html"
+    },
+    {
+      "slug": "menyu-dlya-rebenka-na-nedelyu",
+      "title": "Меню для ребёнка 3–7 лет на неделю",
+      "category": "Семейное меню",
+      "url": "https://menunanedelu.ru/menyu-dlya-rebenka-na-nedelyu.html"
+    },
+    {
+      "slug": "byudzhet-na-pitanie-na-nedelyu",
+      "title": "Бюджет на питание на неделю: структура и контроль расходов",
+      "category": "Бюджет и покупки",
+      "url": "https://menunanedelu.ru/byudzhet-na-pitanie-na-nedelyu.html"
+    },
+    {
+      "slug": "stoimost-produktovoy-korziny-moskva",
+      "title": "Стоимость продуктовой корзины в Москве по 8 торговым сетям",
+      "category": "Бюджет и покупки",
+      "url": "https://menunanedelu.ru/stoimost-produktovoy-korziny-moskva.html"
+    },
+    {
+      "slug": "byudzhetnoe-menyu-na-nedelyu",
+      "title": "Бюджетное меню на неделю: рацион и список покупок",
+      "category": "Бюджет и покупки",
+      "url": "https://menunanedelu.ru/byudzhetnoe-menyu-na-nedelyu.html"
+    },
+    {
+      "slug": "spisok-produktov-na-nedelyu",
+      "title": "Список продуктов на неделю: правила составления",
+      "category": "Бюджет и покупки",
+      "url": "https://menunanedelu.ru/spisok-produktov-na-nedelyu.html"
+    },
+    {
+      "slug": "kak-ekonomit-na-produktah",
+      "title": "Как экономить на продуктах без потери качества питания",
+      "category": "Бюджет и покупки",
+      "url": "https://menunanedelu.ru/kak-ekonomit-na-produktah.html"
+    },
+    {
+      "slug": "kalorii-po-foto",
+      "title": "Подсчёт калорий по фото еды: как работает оценка порции",
+      "category": "КБЖУ и дневник",
+      "url": "https://menunanedelu.ru/kalorii-po-foto.html"
+    },
+    {
+      "slug": "schetchik-kaloriy",
+      "title": "Счётчик калорий после праздников: возвращение в режим",
+      "category": "КБЖУ и дневник",
+      "url": "https://menunanedelu.ru/schetchik-kaloriy.html"
+    },
+    {
+      "slug": "pp-menyu-na-nedelyu",
+      "title": "ПП-меню на неделю из обычных магазинных продуктов",
+      "category": "КБЖУ и дневник",
+      "url": "https://menunanedelu.ru/pp-menyu-na-nedelyu.html"
+    },
+    {
+      "slug": "novogodnee-menyu-2027",
+      "title": "Новогоднее меню 2027: рецепты, подготовка и закупка",
+      "category": "Праздничный стол",
+      "url": "https://menunanedelu.ru/novogodnee-menyu-2027.html"
+    },
+    {
+      "slug": "novogodniy-stol-2027-byudzhet",
+      "title": "Новогодний стол 2027 недорого: расчёт бюджета и меню",
+      "category": "Праздничный стол",
+      "url": "https://menunanedelu.ru/novogodniy-stol-2027-byudzhet.html"
+    },
+    {
+      "slug": "novogodnie-zakuski-i-salaty-2027",
+      "title": "Новогодние закуски и салаты 2027",
+      "category": "Праздничный стол",
+      "url": "https://menunanedelu.ru/novogodnie-zakuski-i-salaty-2027.html"
+    },
+    {
+      "slug": "novogodnee-goryachee-2027",
+      "title": "Горячие блюда на Новый год 2027: 7 рецептов в духовке с граммами на гостей",
+      "category": "Праздничный стол",
+      "url": "https://menunanedelu.ru/novogodnee-goryachee-2027.html"
+    },
+    {
+      "slug": "menyu-na-nedelyu-dlya-pohudeniya",
+      "title": "Меню на неделю для похудения с КБЖУ и списком покупок",
+      "category": "КБЖУ и дневник",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-dlya-pohudeniya.html"
+    },
+    {
+      "slug": "menyu-na-nedelyu-spb",
+      "title": "Меню на неделю в Санкт-Петербурге: рацион, Лента, О’КЕЙ и расчёт корзины",
+      "category": "Региональные гиды",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-spb.html"
+    },
+    {
+      "slug": "menyu-na-nedelyu-ekaterinburg",
+      "title": "Меню на неделю в Екатеринбурге и на Урале: рацион, Монетка, Кировский и бюджет",
+      "category": "Региональные гиды",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-ekaterinburg.html"
+    },
+    {
+      "slug": "menyu-na-nedelyu-kazan",
+      "title": "Меню на неделю в Казани и Татарстане: семейный план, Бахетле и бюджет покупок",
+      "category": "Региональные гиды",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-kazan.html"
+    },
+    {
+      "slug": "menyu-na-nedelyu-novosibirsk",
+      "title": "Меню на неделю в Новосибирске и Сибири: рацион, Ярче!, Мария-Ра и бюджет закупки",
+      "category": "Региональные гиды",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-novosibirsk.html"
+    },
+    {
+      "slug": "menyu-na-nedelyu-krasnodar",
+      "title": "Меню на неделю в Краснодаре и на Юге РФ: сезонный рацион, рынки, Магнит и Табрис",
+      "category": "Региональные гиды",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-krasnodar.html"
+    },
+    {
+      "slug": "menyu-na-nedelyu-nizhniy-novgorod",
+      "title": "Меню на неделю в Нижнем Новгороде: рацион, Евроспар, Спар и бюджет корзины",
+      "category": "Региональные гиды",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-nizhniy-novgorod.html"
+    },
+    {
+      "slug": "menyu-na-nedelyu-voronezh",
+      "title": "Меню на неделю в Воронеже: рацион, Центрторг, Линия, Грядка и бюджет",
+      "category": "Региональные гиды",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-voronezh.html"
+    },
+    {
+      "slug": "menyu-na-nedelyu-sochi",
+      "title": "Меню на неделю в Сочи: лёгкий рацион, Табрис, Магнит, рынки и расчёт корзины",
+      "category": "Региональные гиды",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-sochi.html"
+    },
+    {
+      "slug": "menyu-na-nedelyu-rostov-na-donu",
+      "title": "Меню на неделю в Ростове-на-Дону: сытный рацион, Солнечный круг, Апекс и бюджет",
+      "category": "Региональные гиды",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-rostov-na-donu.html"
+    },
+    {
+      "slug": "menyu-na-nedelyu-samara",
+      "title": "Меню на неделю в Самаре: семейный рацион, Миндаль, Пеликан и Пятёрочка",
+      "category": "Региональные гиды",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-samara.html"
+    },
+    {
+      "slug": "menyu-na-nedelyu-dlya-dvoih",
+      "title": "Меню на неделю для двоих: готовый рацион без испорченных остатков и список покупок",
+      "category": "Семейное меню",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-dlya-dvoih.html"
+    },
+    {
+      "slug": "bystrye-zavtraki-za-10-minut",
+      "title": "Быстрый завтрак за 10 минут: 7 простых идей на неделю с КБЖУ и точными граммовками",
+      "category": "Семейное меню",
+      "url": "https://menunanedelu.ru/bystrye-zavtraki-za-10-minut.html"
+    }
+  ],
+  "channel_url": "https://t.me/menunanedelu_ru"
+}
