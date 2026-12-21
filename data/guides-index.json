@@ -211,6 +211,27 @@
       "title": "Быстрый завтрак за 10 минут: 7 простых идей на неделю с КБЖУ и точными граммовками",
       "category": "Семейное меню",
       "url": "https://menunanedelu.ru/bystrye-zavtraki-za-10-minut.html"
+    },
+    {
+      "title": "Меню на неделю в Уфе: Байрам, Ярмарка и бюджет корзины",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-ufa.html",
+      "category": "geo",
+      "city": "Уфа",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Меню на неделю в Челябинске: Молния SPAR, Монетка и покупки",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-chelyabinsk.html",
+      "category": "geo",
+      "city": "Челябинск",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Меню на неделю в Красноярске: Командор, Красный Яр и покупки",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-krasnoyarsk.html",
+      "category": "geo",
+      "city": "Красноярск",
+      "date": "2026-12-21"
     }
   ],
   "channel_url": "https://t.me/menunanedelu_ru"

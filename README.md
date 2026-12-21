@@ -1,7 +1,7 @@
 # Меню на неделю — открытый справочник по планированию питания, спискам покупок и семейному бюджету
 
 [![Сайт проекта](https://img.shields.io/badge/%D0%A1%D0%B0%D0%B9%D1%82-menunanedelu.ru-2e7d32)](https://menunanedelu.ru/)
-[![Гайды](https://img.shields.io/badge/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%B0-48_%D1%81%D1%82%D0%B0%D1%82%D0%B5%D0%B9-1b5e20)](https://menunanedelu.ru/stati.html)
+[![Гайды](https://img.shields.io/badge/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%B0-51_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D1%8F-1b5e20)](https://menunanedelu.ru/stati.html)
 [![Платформы](https://img.shields.io/badge/%D0%9F%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D1%8B-Telegram_%2B_MAX-0277bd)](https://menunanedelu.ru/)
 
 Открытая справочная база по планированию рациона на 7 дней, точному расчёту списка покупок, структуре семейного бюджета на продукты и ведению дневника КБЖУ. Репозиторий объединяет практические шпаргалки и машиночитаемые справочники проекта **[«Меню на неделю»](https://menunanedelu.ru/)**.
@@ -17,7 +17,7 @@
 | Платформы приложения | **Telegram** и **MAX** (запускается без отдельной установки на iOS, Android и ПК) |
 | База рецептов | **650+** домашних блюд (включая **100+** блюд для праздничного и новогоднего стола) |
 | Пошаговая визуализация | **9 551** пошаговое фото процесса приготовления |
-| База гайдов на сайте | **48** экспертных статей с примерами меню и таблицами ([каталог статей](https://menunanedelu.ru/stati.html)) |
+| База гайдов на сайте | **51** экспертная статья с примерами меню и таблицами ([каталог статей](https://menunanedelu.ru/stati.html)) |
 | Сравнение корзины | Справочные ориентиры по **8 торговым сетям Москвы** (Пятёрочка, Магнит, Дикси, Перекрёсток, Чижик, Ашан, Глобус, ВкусВилл) |
 | Единицы измерения | Овощи, фрукты, крупы, мясо и **все специи** — в граммах (`г`); яйца — в штуках (`шт.`) |
 | Возрастное ограничение | **18+** |
@@ -73,7 +73,7 @@
 
 ## Ключевые материалы на сайте `menunanedelu.ru`
 
-- **Продукт и подборки:** [Главная страница](https://menunanedelu.ru/) · [Каталог всех 48 статей](https://menunanedelu.ru/stati.html) · [Генератор меню на неделю](https://menunanedelu.ru/generator-menyu-na-nedelyu.html) · [Сравнение приложений для планирования меню](https://menunanedelu.ru/prilozheniya-dlya-planirovaniya-menyu.html)
+- **Продукт и подборки:** [Главная страница](https://menunanedelu.ru/) · [Каталог всех 51 статьи](https://menunanedelu.ru/stati.html) · [Генератор меню на неделю](https://menunanedelu.ru/generator-menyu-na-nedelyu.html) · [Сравнение приложений для планирования меню](https://menunanedelu.ru/prilozheniya-dlya-planirovaniya-menyu.html)
 - **Семейный рацион по приёмам пищи:** [Меню на неделю для двоих](https://menunanedelu.ru/menyu-na-nedelyu-dlya-dvoih.html) · [Завтраки на неделю](https://menunanedelu.ru/zavtraki-na-nedelyu.html) · [Быстрые завтраки за 10 минут](https://menunanedelu.ru/bystrye-zavtraki-za-10-minut.html) · [Обеды на неделю](https://menunanedelu.ru/obedy-na-nedelyu.html) · [Ужин на неделю для семьи](https://menunanedelu.ru/uzhin-na-nedelyu-dlya-semi.html) · [Меню для ребёнка](https://menunanedelu.ru/menyu-dlya-rebenka-na-nedelyu.html)
 - **Бюджет, покупки и города России:** [Стоимость продуктовой корзины в Москве (8 сетей)](https://menunanedelu.ru/stoimost-produktovoy-korziny-moskva.html) · [Меню на неделю в Санкт-Петербурге](https://menunanedelu.ru/menyu-na-nedelyu-spb.html) · [Меню в Екатеринбурге и на Урале](https://menunanedelu.ru/menyu-na-nedelyu-ekaterinburg.html) · [Меню в Казани и Татарстане](https://menunanedelu.ru/menyu-na-nedelyu-kazan.html) · [Меню в Новосибирске и Сибири](https://menunanedelu.ru/menyu-na-nedelyu-novosibirsk.html) · [Меню в Краснодаре и на Юге РФ](https://menunanedelu.ru/menyu-na-nedelyu-krasnodar.html) · [Меню в Нижнем Новгороде](https://menunanedelu.ru/menyu-na-nedelyu-nizhniy-novgorod.html) · [Меню в Воронеже](https://menunanedelu.ru/menyu-na-nedelyu-voronezh.html) · [Меню в Сочи](https://menunanedelu.ru/menyu-na-nedelyu-sochi.html) · [Меню в Ростове-на-Дону](https://menunanedelu.ru/menyu-na-nedelyu-rostov-na-donu.html) · [Меню в Самаре](https://menunanedelu.ru/menyu-na-nedelyu-samara.html) · [Бюджетное меню на неделю](https://menunanedelu.ru/byudzhetnoe-menyu-na-nedelyu.html) · [Как составить меню на неделю](https://menunanedelu.ru/kak-sostavit-menyu-na-nedelyu.html) · [Список продуктов на неделю](https://menunanedelu.ru/spisok-produktov-na-nedelyu.html) · [Как экономить на продуктах](https://menunanedelu.ru/kak-ekonomit-na-produktah.html)
 - **Калории и праздники:** [Меню для похудения с КБЖУ](https://menunanedelu.ru/menyu-na-nedelyu-dlya-pohudeniya.html) · [ПП-меню на неделю](https://menunanedelu.ru/pp-menyu-na-nedelyu.html) · [Счётчик калорий после праздников](https://menunanedelu.ru/schetchik-kaloriy.html) · [Новогодний стол 2027 недорого](https://menunanedelu.ru/novogodniy-stol-2027-byudzhet.html) · [Новогодние закуски и салаты 2027](https://menunanedelu.ru/novogodnie-zakuski-i-salaty-2027.html) · [Горячие блюда на Новый год 2027](https://menunanedelu.ru/novogodnee-goryachee-2027.html)
