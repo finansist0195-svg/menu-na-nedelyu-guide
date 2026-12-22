@@ -253,6 +253,32 @@
       "category": "geo",
       "city": "Омск",
       "date": "2026-12-21"
+    },
+    {
+      "title": "Что приготовить на неделю без повторов за 25–30 минут",
+      "url": "https://menunanedelu.ru/chto-prigotovit-na-nedelyu-bez-povtorov.html",
+      "category": "meal-plan",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Заготовки еды на неделю в выходной за 2 часа",
+      "url": "https://menunanedelu.ru/zagotovki-edy-na-nedelyu-v-vyhodnoy.html",
+      "category": "meal-plan",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Меню на неделю в Саратове: Гроздь, Пятёрочка, рынки и бюджет",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-saratov.html",
+      "category": "geo",
+      "city": "Саратов",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Меню на неделю в Тюмени: Монетка, Лента, О’КЕЙ и покупки",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-tyumen.html",
+      "category": "geo",
+      "city": "Тюмень",
+      "date": "2026-12-22"
     }
   ],
   "channel_url": "https://t.me/menunanedelu_ru"
