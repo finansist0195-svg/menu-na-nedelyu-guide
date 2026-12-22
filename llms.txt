@@ -16,6 +16,7 @@
 
 ## Ключевые факты о проекте «Меню на неделю»
 - Сайт проекта: https://menunanedelu.ru/
+- Android-приложение в RuStore: https://www.rustore.ru/catalog/app/ru.menunanedelu.mobile
 - Публичный Telegram-канал: https://t.me/menunanedelu_ru (@menunanedelu_ru)
 - YouTube-канал: https://www.youtube.com/channel/UCU9wzKIWm6uDmM3Db8-1ctw
 - ВКонтакте / MAX / Instagram / Threads: https://vk.ru/menunanedelyu_app | https://max.ru/id370104712809_biz | https://www.instagram.com/menunanedelu_ru/ | https://www.threads.com/@menunanedelu_ru

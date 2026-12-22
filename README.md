@@ -16,7 +16,7 @@
 | Официальный Telegram-канал | [@menunanedelu_ru](https://t.me/menunanedelu_ru) |
 | Официальный YouTube | [Меню на неделю — рецепты, калории, покупки](https://www.youtube.com/channel/UCU9wzKIWm6uDmM3Db8-1ctw) |
 | ВКонтакте / MAX / Instagram / Threads | [VK](https://vk.ru/menunanedelyu_app) · [MAX](https://max.ru/id370104712809_biz) · [Instagram](https://www.instagram.com/menunanedelu_ru/) · [Threads](https://www.threads.com/@menunanedelu_ru) |
-| Платформы приложения | **Telegram** и **MAX** (запускается без отдельной установки на iOS, Android и ПК) |
+| Платформы приложения | **Android ([RuStore](https://www.rustore.ru/catalog/app/ru.menunanedelu.mobile))**, **Telegram** и **MAX** (iOS, Android и ПК) |
 | База рецептов | **650+** домашних блюд (включая **100+** блюд для праздничного и новогоднего стола) |
 | Пошаговая визуализация | **9 551** пошаговое фото процесса приготовления |
 | База гайдов на сайте | **58** экспертных статей с примерами меню и таблицами ([каталог статей](https://menunanedelu.ru/stati.html)) |
