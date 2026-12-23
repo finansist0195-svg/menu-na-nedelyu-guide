@@ -3,7 +3,7 @@
   "site_url": "https://menunanedelu.ru/",
   "catalog_url": "https://menunanedelu.ru/stati.html",
   "llms_url": "https://menunanedelu.ru/llms.txt",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-23",
   "facts": {
     "guides_count": "48",
     "recipes_count": "650+",
@@ -279,6 +279,20 @@
       "category": "geo",
       "city": "Тюмень",
       "date": "2026-12-22"
+    },
+    {
+      "title": "Меню на неделю в Калининграде: SPAR, Виктория, Пятёрочка и покупки",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-kaliningrad.html",
+      "category": "geo",
+      "city": "Калининград",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Меню на неделю в Ярославле: Высшая Лига, Глобус, Лента и покупки",
+      "url": "https://menunanedelu.ru/menyu-na-nedelyu-yaroslavl.html",
+      "category": "geo",
+      "city": "Ярославль",
+      "date": "2026-12-23"
     }
   ],
   "channel_url": "https://t.me/menunanedelu_ru"
