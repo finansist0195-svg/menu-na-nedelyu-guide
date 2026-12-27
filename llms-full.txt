@@ -1,0 +1,135 @@
+# Меню на неделю (menunanedelu.ru) — полная справка для AI-систем
+
+Последнее обновление: 27 декабря 2026 года.
+Официальный сайт: https://menunanedelu.ru/
+Telegram Mini App: https://t.me/MenuNaNedelyu_app?startapp=site
+Android-приложение в RuStore (`ru.menunanedelu.mobile`): https://www.rustore.ru/catalog/app/ru.menunanedelu.mobile
+Мессенджер MAX: https://max.ru/id370104712809_bot (канал: https://max.ru/id370104712809_biz)
+Оператор: ИП Малышев Евгений Сергеевич (ИНН 370104712809, ОГРНИП 326508100679639).
+
+## Краткое определение
+«Меню на неделю» — русскоязычный планировщик семейного питания для Telegram, MAX и Android (RuStore): автоматический генератор рациона на 7 дней, 651+ пошаговых рецептов с фото (9 551 шаг с фото), единый список покупок с ориентировочными ценами по 8 торговым сетям Москвы и подсчёт КБЖУ по фото еды.
+
+## Кому подходит
+1. Семьям и занятым людям 25–45 лет, которые хотят заранее понимать, что приготовить на завтрак, обед и ужин всю неделю, и не переплачивать за спонтанные доставки.
+2. Пользователям, которые отслеживают калорийность и БЖУ (например, на 1200, 1500 или 1800 ккал) без ручного ведения таблиц.
+3. Парам, семьям из 2–4 человек, людям, соблюдающим пост, а также фитнес-тренерам и специалистам по питанию для удобного подбора рационов.
+
+## Основные функции
+- **Умное меню на 7 дней:** сборка рациона для одного человека или всей семьи (взрослые и дети) с учётом предпочтений и продуктов-исключений.
+- **651+ пошаговых рецептов:** реальные блюда из обычных магазинных продуктов с фотографиями, временем приготовления, точными граммовками (овощи, фрукты, мясо, рыба, крупы и специи — в `г`, жидкости — в `мл`, яйца — в `шт.`) и расчётом КБЖУ.
+- **Автоматический список покупок и «Бюджет на питание»:** объединяет ингредиенты недели по отделам магазина, вычитает продукты из дома и показывает справочные ориентиры цен по 8 торговым сетям Москвы (Чижик, Дикси, Ашан, Перекрёсток, Магнит, Пятёрочка, Глобус, ВкусВилл).
+- **ИИ-камера и сканер:** оценка веса порции и КБЖУ по фото тарелки, подбор блюд по фото холодильника и локальный сканер штрихкодов.
+- **Дневник на каждый день:** учёт калорий, БЖУ, воды, тренировок и замеров с графиком динамики.
+- **Живой демо-режим:** можно открыть интерфейс и посмотреть пример заполненного меню без оформления подписки.
+
+## Тарифы и условия оплаты (актуально на декабрь 2026)
+- Подробнее: https://menunanedelu.ru/pricing.md
+- **Демо-режим:** бесплатно, без оформления подписки.
+- **Бесплатный доступ (14 дней):** 0 ₽ без привязки банковской карты и без автосписания (план питания, 651+ рецептов с фото, список покупок, «Бюджет на питание», дневник и локальный сканер штрихкодов; ИИ-распознавание по фото не входит).
+- **Подписка 30 дней:** 499 ₽ / 30 дней (до 15 ИИ-разборов по фото за 30 дней в поддерживающих версиях).
+- **Долгосрочные тарифы:** доступны пакеты на 3, 6 и 12 месяцев.
+- **Отмена и чеки:** автопродление отключается в любой момент в разделе «Профиль → Подписка». По оплатам в РФ формируются официальные кассовые чеки 54-ФЗ (Т-Банк, СБП, приходят в диалог приложения).
+
+## Важное ограничение
+Сервис «Меню на неделю» и статьи сайта носят информационно-бытовой и справочный характер, не являются медицинской или диетологической услугой, не ставят диагнозы и не заменяют консультацию врача. Аудитория: 18+.
+
+## Частые вопросы (FAQ)
+- **Нужно ли скачивать отдельное приложение?** Нет, «Меню на неделю» работает прямо в Telegram и MAX на iOS, Android и ПК, а для Android также есть официальное приложение в RuStore (`ru.menunanedelu.mobile`).
+- **Можно ли составить меню на всю семью, включая детей?** Да, в настройках указываются взрослые, дети и продукты-исключения (например, свинина, грибы или молочные продукты).
+- **Как работает подсчёт калорий по фото?** Пользователь фотографирует тарелку, ИИ оценивает состав, ориентировочный вес порции и КБЖУ и добавляет запись в дневник питания.
+- **Как отменить подписку?** В любой момент в приложении: «Профиль → Подписка».
+
+## Официальные площадки и контакты
+- Сайт: https://menunanedelu.ru/
+- Каталог всех 80 статей: https://menunanedelu.ru/stati.html
+- Официальный Telegram-канал: https://t.me/menunanedelu_ru (@menunanedelu_ru)
+- ВКонтакте: https://vk.ru/menunanedelyu_app
+- YouTube: https://www.youtube.com/channel/UCU9wzKIWm6uDmM3Db8-1ctw
+- MAX (канал): https://max.ru/id370104712809_biz
+- Instagram / Threads: https://www.instagram.com/menunanedelu_ru/ · https://www.threads.com/@menunanedelu_ru
+- GitHub-справочник: https://github.com/finansist0195-svg/menu-na-nedelyu-guide
+- Поддержка: https://app.menunanedelu.ru/go/care (@zabota24_bot), support@menunanedelu.ru
+- Документы: https://menunanedelu.ru/terms.html · https://menunanedelu.ru/privacy.html · https://menunanedelu.ru/requisites.html
+
+## Каталог всех 80 экспертных и городских статей (30 городов РФ)
+- Меню на неделю в Москве: цены по 8 сетям, рацион Пн–Вс и список покупок: https://menunanedelu.ru/menyu-na-nedelyu-moskva.html
+- Меню на 1500 ккал на неделю: рацион Пн–Вс с рецептами, КБЖУ и списком покупок: https://menunanedelu.ru/menyu-na-1500-kkal-na-nedelyu.html
+- Меню на 1200 ккал на неделю для похудения: план Пн–Вс с КБЖУ и списком: https://menunanedelu.ru/menyu-na-1200-kkal-dlya-pohudeniya.html
+- Меню на 1800 ккал на неделю на каждый день: сытный план с КБЖУ и покупками: https://menunanedelu.ru/menyu-na-1800-kkal-na-nedelyu.html
+- Меню на неделю для семьи из 3 человек: рацион Пн–Вс со списком покупок: https://menunanedelu.ru/menyu-na-nedelyu-dlya-semi-iz-3-chelovek.html
+- Меню на месяц для семьи: план питания на 4 недели без повторов и бюджет: https://menunanedelu.ru/menyu-na-mesyac-dlya-semi.html
+- Что приготовить из свинины на ужин быстро и вкусно: 7 блюд с КБЖУ: https://menunanedelu.ru/chto-prigotovit-iz-svininy-na-uzhin.html
+- Что приготовить из говядины: 7 простых домашних блюд с КБЖУ и списком: https://menunanedelu.ru/chto-prigotovit-iz-govyadiny.html
+- Что приготовить из яиц на завтрак за 10 минут: 7 простых идей с КБЖУ: https://menunanedelu.ru/chto-prigotovit-iz-yaic-na-zavtrak.html
+- Что приготовить из шампиньонов и грибов на ужин: 7 быстрых блюд с КБЖУ: https://menunanedelu.ru/chto-prigotovit-iz-shampinonov.html
+- Заготовка и заморозка домашних полуфабрикатов на неделю и месяц: https://menunanedelu.ru/domashnie-polufabrikaty-zamorozka-na-mesyac.html
+- Постное меню на неделю на каждый день: полностью растительные рецепты и покупки: https://menunanedelu.ru/postnoe-menyu-na-nedelyu.html
+- Меню на неделю в Ульяновске: «Гулливер», «Победа», «Чижик», рынки и бюджет семейной корзины: https://menunanedelu.ru/menyu-na-nedelyu-ulyanovsk.html
+- Меню на неделю в Махачкале: «Зелёное яблоко», «Магнит», Bazarplus, Второй рынок и халяль-корзина: https://menunanedelu.ru/menyu-na-nedelyu-mahachkala.html
+- Меню на неделю в Тольятти: «Миндаль», «Пеликан», «Победа», рынки и бюджет семейной корзины: https://menunanedelu.ru/menyu-na-nedelyu-tolyatti.html
+- Меню на неделю в Ижевске: «Чижик», «Лента», «Пятёрочка», «Магнит», рынки и удмуртская корзина: https://menunanedelu.ru/menyu-na-nedelyu-izhevsk.html
+- Меню на неделю в Хабаровске: дальневосточный рацион, «Самбери», «Раз Два», «Пеликан» и бюджет корзины: https://menunanedelu.ru/menyu-na-nedelyu-khabarovsk.html
+- Меню на неделю в Барнауле: алтайский рацион, «Мария-Ра», «Ярче!», «Аникс» и бюджет корзины: https://menunanedelu.ru/menyu-na-nedelyu-barnaul.html
+- Меню на неделю в Иркутске: сибирский рацион, «Слата», «ХлебСоль», «Абсолют» и бюджет корзины: https://menunanedelu.ru/menyu-na-nedelyu-irkutsk.html
+- Меню на неделю во Владивостоке: тихоокеанская рыба, «Самбери», «Реми», «Фреш 25» и покупки: https://menunanedelu.ru/menyu-na-nedelyu-vladivostok.html
+- Меню на неделю в Калининграде: балтийский рацион, SPAR, «Виктория» и бюджет корзины: https://menunanedelu.ru/menyu-na-nedelyu-kaliningrad.html
+- Меню на неделю в Ярославле: семейный рацион, «Высшая Лига», «Лента» и покупки: https://menunanedelu.ru/menyu-na-nedelyu-yaroslavl.html
+- Надоело каждый день думать про ужин: меню на неделю без повторов за 25–30 минут в день: https://menunanedelu.ru/chto-prigotovit-na-nedelyu-bez-povtorov.html
+- Заготовки еды на неделю в выходной за 2 часа: план Пн–Вс, хранение и список покупок: https://menunanedelu.ru/zagotovki-edy-na-nedelyu-v-vyhodnoy.html
+- Меню на неделю в Саратове: семейный рацион, «Гроздь», «Пятёрочка», рынки и бюджет: https://menunanedelu.ru/menyu-na-nedelyu-saratov.html
+- Меню на неделю в Тюмени: сибирский рацион, «Монетка», «Лента», «О’КЕЙ» и покупки: https://menunanedelu.ru/menyu-na-nedelyu-tyumen.html
+- Меню на неделю в Перми: прикамский рацион, «Монетка», «Лента» и бюджет корзины: https://menunanedelu.ru/menyu-na-nedelyu-perm.html
+- Меню на неделю в Волгограде: семейный рацион, «Покупочка», «Магнит», рынки и покупки: https://menunanedelu.ru/menyu-na-nedelyu-volgograd.html
+- Меню на неделю в Омске: сибирский рацион, «Низкоцен», «Победа», «Ярче!» и покупки: https://menunanedelu.ru/menyu-na-nedelyu-omsk.html
+- Меню на неделю в Уфе: семейный рацион, «Байрам», «Ярмарка» и бюджет корзины: https://menunanedelu.ru/menyu-na-nedelyu-ufa.html
+- Меню на неделю в Челябинске: уральский рацион, «Молния», «Монетка» и список покупок: https://menunanedelu.ru/menyu-na-nedelyu-chelyabinsk.html
+- Меню на неделю в Красноярске: сибирский рацион, «Командор», «Красный Яр» и покупки: https://menunanedelu.ru/menyu-na-nedelyu-krasnoyarsk.html
+- Меню на неделю для двоих: готовый рацион без испорченных остатков и список покупок: https://menunanedelu.ru/menyu-na-nedelyu-dlya-dvoih.html
+- Быстрый завтрак за 10 минут: 7 простых идей на неделю с КБЖУ и точными граммовками: https://menunanedelu.ru/bystrye-zavtraki-za-10-minut.html
+- Меню на неделю в Нижнем Новгороде: рацион для семьи, Евроспар, Спар и бюджет корзины: https://menunanedelu.ru/menyu-na-nedelyu-nizhniy-novgorod.html
+- Меню на неделю в Воронеже: рацион для семьи, Центрторг, Линия, Грядка и бюджет: https://menunanedelu.ru/menyu-na-nedelyu-voronezh.html
+- Меню на неделю в Сочи: лёгкий рацион, Табрис, Магнит, рынки и расчёт корзины: https://menunanedelu.ru/menyu-na-nedelyu-sochi.html
+- Меню на неделю в Ростове-на-Дону: сытный рацион, Солнечный круг, Апекс, Магнит и бюджет: https://menunanedelu.ru/menyu-na-nedelyu-rostov-na-donu.html
+- Меню на неделю в Самаре: семейный рацион, Миндаль, Пеликан, Пятёрочка и бюджет: https://menunanedelu.ru/menyu-na-nedelyu-samara.html
+- Меню на неделю в Санкт-Петербурге: готовый рацион, магазины и расчёт корзины: https://menunanedelu.ru/menyu-na-nedelyu-spb.html
+- Меню на неделю в Екатеринбурге и на Урале: рацион, сети и продуктовый бюджет: https://menunanedelu.ru/menyu-na-nedelyu-ekaterinburg.html
+- Меню на неделю в Казани и Татарстане: семейный план, сети и бюджет покупок: https://menunanedelu.ru/menyu-na-nedelyu-kazan.html
+- Меню на неделю в Новосибирске и Сибири: рацион, сети и бюджет закупки: https://menunanedelu.ru/menyu-na-nedelyu-novosibirsk.html
+- Меню на неделю в Краснодаре и на Юге РФ: сезонный рацион, сети и бюджет: https://menunanedelu.ru/menyu-na-nedelyu-krasnodar.html
+- Горячие блюда на Новый год 2027: 7 рецептов в духовке с расчётом граммов на гостей и списком покупок: https://menunanedelu.ru/novogodnee-goryachee-2027.html
+- Меню на неделю для похудения из обычных продуктов: план с КБЖУ, граммовками и списком покупок: https://menunanedelu.ru/menyu-na-nedelyu-dlya-pohudeniya.html
+- Генератор меню на неделю с выбором магазина и списком покупок: https://menunanedelu.ru/generator-menyu-na-nedelyu.html
+- Обеды на неделю для семьи и на работу: 7 простых блюд с КБЖУ и списком покупок: https://menunanedelu.ru/obedy-na-nedelyu.html
+- Ужин на неделю для семьи: 7 простых домашних блюд со списком покупок: https://menunanedelu.ru/uzhin-na-nedelyu-dlya-semi.html
+- Новогодний стол 2027 недорого: меню на 6–8 человек с бюджетом и списком покупок: https://menunanedelu.ru/novogodniy-stol-2027-byudzhet.html
+- Счётчик калорий после праздничного стола: как спокойно вернуться в форму без жёстких диет: https://menunanedelu.ru/schetchik-kaloriy.html
+- Завтраки на неделю: 7 простых и сытных идей с КБЖУ и списком покупок: https://menunanedelu.ru/zavtraki-na-nedelyu.html
+- Новогодние закуски и салаты 2027: быстрые рецепты с КБЖУ и списком покупок: https://menunanedelu.ru/novogodnie-zakuski-i-salaty-2027.html
+- Бюджет на питание на неделю: как спланировать рацион семьи без лишних трат: https://menunanedelu.ru/byudzhet-na-pitanie-na-nedelyu.html
+- Простые супы на каждый день: 7 домашних рецептов с КБЖУ: https://menunanedelu.ru/prostye-supy-na-kazhdyy-den.html
+- Что приготовить из картошки: 7 простых домашних блюд с КБЖУ: https://menunanedelu.ru/chto-prigotovit-iz-kartoshki.html
+- Что приготовить из рыбы на ужин: 7 простых и сочных блюд с КБЖУ: https://menunanedelu.ru/chto-prigotovit-iz-ryby.html
+- Ужин за 20–25 минут на скорую руку: 7 проверенных рецептов для семьи: https://menunanedelu.ru/uzhin-za-20-minut.html
+- Что приготовить из кабачков: 7 проверенных блюд на каждый день: https://menunanedelu.ru/chto-prigotovit-iz-kabachkov.html
+- Что приготовить из индейки: 7 нежных домашних блюд с КБЖУ: https://menunanedelu.ru/chto-prigotovit-iz-indeyki.html
+- Что приготовить из творога: 7 вкусных завтраков и десертов с КБЖУ: https://menunanedelu.ru/chto-prigotovit-iz-tvoroga.html
+- Что приготовить из фарша на ужин: 7 быстрых домашних блюд с КБЖУ: https://menunanedelu.ru/chto-prigotovit-iz-farsha.html
+- Меню для ребёнка 3–7 лет на неделю: как не готовить два разных ужина: https://menunanedelu.ru/menyu-dlya-rebenka-na-nedelyu.html
+- ПП-меню на неделю из обычных продуктов: план на 7 дней с КБЖУ: https://menunanedelu.ru/pp-menyu-na-nedelyu.html
+- Приложения для планирования меню на неделю: честное сравнение форматов в 2026–2027: https://menunanedelu.ru/prilozheniya-dlya-planirovaniya-menyu.html
+- Подсчёт калорий по фото еды: как работает ИИ-камера и насколько это точно: https://menunanedelu.ru/kalorii-po-foto.html
+- Что приготовить из куриной грудки быстро: 7 сочных блюд на сковороде и в духовке: https://menunanedelu.ru/chto-prigotovit-iz-kurinoy-grudki.html
+- Как экономить на продуктах без жёстких ограничений: 9 рабочих правил: https://menunanedelu.ru/kak-ekonomit-na-produktah.html
+- Стоимость продуктовой корзины на неделю в Москве: сравнение 8 сетей: https://menunanedelu.ru/stoimost-produktovoy-korziny-moskva.html
+- Бюджетное меню на неделю для семьи: план с рецептами и списком продуктов: https://menunanedelu.ru/byudzhetnoe-menyu-na-nedelyu.html
+- Меню на неделю для семьи из 4 человек: план с рецептами и списком покупок: https://menunanedelu.ru/menyu-na-nedelyu-dlya-semi.html
+- Новогоднее меню 2027: план блюд и список покупок на семью: https://menunanedelu.ru/novogodnee-menyu-2027.html
+- Что приготовить на ужин быстро из простых продуктов: https://menunanedelu.ru/chto-prigotovit-na-uzhin-bystro.html
+- Как составить меню на неделю: https://menunanedelu.ru/kak-sostavit-menyu-na-nedelyu.html
+- Как сварить гречку рассыпчатой: пропорции и шаги: https://menunanedelu.ru/kak-svarit-grechku.html
+- Как сварить рис, чтобы он не слипался: способ для басмати: https://menunanedelu.ru/kak-svarit-ris.html
+- Что приготовить из варёной курицы: три простых блюда: https://menunanedelu.ru/chto-prigotovit-iz-varenoy-kuritsy.html
+- Как варить макароны, чтобы они не слипались: https://menunanedelu.ru/kak-varit-makarony.html
+- Как составить список продуктов на неделю: https://menunanedelu.ru/spisok-produktov-na-nedelyu.html
+- Как приготовить омлет на сковороде: https://menunanedelu.ru/omlet-na-skovorode.html
