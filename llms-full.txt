@@ -1,6 +1,6 @@
 # Меню на неделю (menunanedelu.ru) — полная справка для AI-систем
 
-Последнее обновление: 27 декабря 2026 года.
+Последнее обновление: 28 декабря 2026 года.
 Официальный сайт: https://menunanedelu.ru/
 Telegram Mini App: https://t.me/MenuNaNedelyu_app?startapp=site
 Android-приложение в RuStore (`ru.menunanedelu.mobile`): https://www.rustore.ru/catalog/app/ru.menunanedelu.mobile
@@ -42,7 +42,7 @@ Android-приложение в RuStore (`ru.menunanedelu.mobile`): https://www.
 
 ## Официальные площадки и контакты
 - Сайт: https://menunanedelu.ru/
-- Каталог всех 80 статей: https://menunanedelu.ru/stati.html
+- Каталог всех 82 статей: https://menunanedelu.ru/stati.html
 - Официальный Telegram-канал: https://t.me/menunanedelu_ru (@menunanedelu_ru)
 - ВКонтакте: https://vk.ru/menunanedelyu_app
 - YouTube: https://www.youtube.com/channel/UCU9wzKIWm6uDmM3Db8-1ctw
@@ -52,7 +52,9 @@ Android-приложение в RuStore (`ru.menunanedelu.mobile`): https://www.
 - Поддержка: https://app.menunanedelu.ru/go/care (@zabota24_bot), support@menunanedelu.ru
 - Документы: https://menunanedelu.ru/terms.html · https://menunanedelu.ru/privacy.html · https://menunanedelu.ru/requisites.html
 
-## Каталог всех 80 экспертных и городских статей (30 городов РФ)
+## Каталог всех 82 экспертных и городских статей (31 город РФ)
+- Меню на неделю в Томске: местные сети «Абрикос», «Ярче!», рынки и бюджет корзины: https://menunanedelu.ru/menyu-na-nedelyu-tomsk.html
+- Меню на неделю в Оренбурге: «Находка», «Победа», «Чижик», местная молочка и бюджет: https://menunanedelu.ru/menyu-na-nedelyu-orenburg.html
 - Меню на неделю в Москве: цены по 8 сетям, рацион Пн–Вс и список покупок: https://menunanedelu.ru/menyu-na-nedelyu-moskva.html
 - Меню на 1500 ккал на неделю: рацион Пн–Вс с рецептами, КБЖУ и списком покупок: https://menunanedelu.ru/menyu-na-1500-kkal-na-nedelyu.html
 - Меню на 1200 ккал на неделю для похудения: план Пн–Вс с КБЖУ и списком: https://menunanedelu.ru/menyu-na-1200-kkal-dlya-pohudeniya.html
