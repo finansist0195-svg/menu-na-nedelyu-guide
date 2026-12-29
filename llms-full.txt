@@ -52,7 +52,7 @@ Android-приложение в RuStore (`ru.menunanedelu.mobile`): https://www.
 - Поддержка: https://app.menunanedelu.ru/go/care (@zabota24_bot), support@menunanedelu.ru
 - Документы: https://menunanedelu.ru/terms.html · https://menunanedelu.ru/privacy.html · https://menunanedelu.ru/requisites.html
 
-## Каталог всех 82 экспертных и городских статей (31 город РФ)
+## Каталог всех 84 экспертных и городских статей (33 города РФ)
 - Меню на неделю в Томске: местные сети «Абрикос», «Ярче!», рынки и бюджет корзины: https://menunanedelu.ru/menyu-na-nedelyu-tomsk.html
 - Меню на неделю в Оренбурге: «Находка», «Победа», «Чижик», местная молочка и бюджет: https://menunanedelu.ru/menyu-na-nedelyu-orenburg.html
 - Меню на неделю в Москве: цены по 8 сетям, рацион Пн–Вс и список покупок: https://menunanedelu.ru/menyu-na-nedelyu-moskva.html
@@ -135,3 +135,5 @@ Android-приложение в RuStore (`ru.menunanedelu.mobile`): https://www.
 - Как варить макароны, чтобы они не слипались: https://menunanedelu.ru/kak-varit-makarony.html
 - Как составить список продуктов на неделю: https://menunanedelu.ru/spisok-produktov-na-nedelyu.html
 - Как приготовить омлет на сковороде: https://menunanedelu.ru/omlet-na-skovorode.html
+- [Меню на неделю в Кемерово: Бегемаг, Ярче!, Мария-Ра](https://menunanedelu.ru/menyu-na-nedelyu-kemerovo.html): Сытный зимний рацион Пн–Вс для семьи в Кемерово, разбор сетей «Бегемаг», «Ярче!», «Мария-Ра», «Чижик», «Лента», «Метро», 3 рынков и список покупок в г, мл и шт.
+- [Меню на неделю в Набережных Челнах: сети, рынки, бюджет](https://menunanedelu.ru/menyu-na-nedelyu-naberezhnye-chelny.html): Семейный рацион Пн–Вс для Набережных Челнов, разбор сетей «Байрам», «Находка», «Победа», «Чижик», «Лента», Агропромпарка «Южный» и список покупок в г, мл и шт.
